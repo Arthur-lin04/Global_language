@@ -87,3 +87,12 @@ GPU 測試成功
 - [x] README 與 AI_USAGE 已更新
 - [x] (選做) 修改 B 設定並比較完成
 - [x] commit & push，並打開 GitHub 確認
+
+
+- [x] 所有檢查成功，notebook 保留執行輸出並存檔
+- [x] 比對兩題的實際回答並完成反思
+- [x] `week13_api_check.json` 已產生，且不含 API key
+- [x] `AI_USAGE.md` 新增 **Week 13** 段落
+- [x] `requirements.txt` 有 `openai`、`python-dotenv`
+- [x] `.gitignore` 忽略 `.env`；`git status` 不應出現 `.env`
+- [x] commit & push，並打開 GitHub 確認檔案已上傳
