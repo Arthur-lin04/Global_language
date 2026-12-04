@@ -88,7 +88,7 @@ GPU 測試成功
 - [x] (選做) 修改 B 設定並比較完成
 - [x] commit & push，並打開 GitHub 確認
 
-
+### Week 13: 13_api_check
 - [x] 所有檢查成功，notebook 保留執行輸出並存檔
 - [x] 比對兩題的實際回答並完成反思
 - [x] `week13_api_check.json` 已產生，且不含 API key
