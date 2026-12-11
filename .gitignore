@@ -59,6 +59,7 @@ week10_slide_deck/
 # Week 12：切塊輸出與向量索引不上傳
 data/processed_v2/
 data/processed_v2_800/
+data/feedback.json
 
 # Week 13：API key 暫存檔不上傳
 api_key.txt

@@ -104,4 +104,18 @@ GPU 測試成功
 - [x] **11 題測試**：有答案題答對 **6 / 8**；3 題校規沒有的問題中，**3 / 3** 回答找不到。Q08 未檢索到答案片段，模型回答找不到；N11 未檢索到答案片段，模型卻給出錯誤回答。
 - [x] **自己出 3 題並親自查證**：1 題答案與引用皆正確；1 題答案內容正確但引用條號錯誤；1 題語料外問題正確回答找不到。
 - [x] **Week 14 產出**：已產生 `week14_rag_results.json`，notebook 已保留執行輸出。
-- [ ] （自學，12/27 前）Streamlit 網頁介面 `app/app.py`
+- [x] **自學 Streamlit 網頁介面**：`app/app.py` 提供三個範例問題、聊天紀錄、來源條文、檢索數量調整與啟動載入狀態；已加入 `requirements.txt`。
+- [x] **介面個人化**：頁面標示學號姓名，回答可用 👍／👎 評價並存入 `data/feedback.json`。
+- [ ] **介面截圖**：完成頁面操作後存成 `app/screenshot.png`。
+
+#### 啟動 Week 14 網頁
+
+在專案根目錄啟用 `.venv` 後執行：
+
+```bash
+pip install -r requirements.txt
+streamlit run app/app.py
+```
+
+網頁會使用第 12 週的條文資料與向量索引，以及 `.env` 中的 `GROQ_API_KEY`。請勿分享或提交 `.env`。
+回饋紀錄保存在本機 `data/feedback.json`，此檔案已加入 `.gitignore`，不會隨程式推送。
